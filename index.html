@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maaş Hesaplayıcı</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0077cc" />
+  <link rel="icon" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="1.png" />
+</head>
+<body>
+  <!-- Tema geçiş butonu -->
+  <div class="theme-toggle" id="themeToggle">
+    <div class="slider">
+      <span class="icon left">🌞</span>
+      <span class="icon right">🌙</span>
+      <div class="circle" id="sliderCircle"></div>
+    </div>
+  </div>
+  <div class="container">
+    <h1>Maaş Hesaplayıcı</h1>
+
+    <div class="inputs">
+      <label>Maaş: <input type="number" id="salary" placeholder="₺" /></label>
+      <label>Resmi Tatil Saati: <input type="number" id="holidayHours" placeholder="Saat" /></label>
+    </div>
+
+    <div class="legend-wrapper">
+      <button class="legend-toggle" id="legendToggle">🎨 Renk Anlamları</button>
+      <div class="legend-content" id="legendContent">
+        <div><span class="legend-box legend-1"></span> Gündüz (1)</div>
+        <div><span class="legend-box legend-2"></span> Gece (2)</div>
+        <div><span class="legend-box legend-H"></span> İzinli (H)</div>
+        <div><span class="legend-box legend-Y"></span> Yıllık İzin (Y)</div>
+      </div>
+    </div>
+
+    <div class="legend-wrapper">
+      <button class="legend-toggle" id="calendarToggle">📅 Vardiya Takvimi</button>
+      <div class="legend-content" id="calendarContent">
+        <div class="calendar-controls">
+          <select id="calendarMonth">
+            <option value="0">Ocak</option>
+            <option value="1">Şubat</option>
+            <option value="2">Mart</option>
+            <option value="3">Nisan</option>
+            <option value="4">Mayıs</option>
+            <option value="5">Haziran</option>
+            <option value="6">Temmuz</option>
+            <option value="7">Ağustos</option>
+            <option value="8">Eylül</option>
+            <option value="9">Ekim</option>
+            <option value="10">Kasım</option>
+            <option value="11">Aralık</option>
+          </select>
+          <select id="calendarYear"></select>
+          <button id="saveCalendarBtn" class="small-btn">💾 Kaydet</button>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+    </div>
+
+    <div class="days-grid" id="daysGrid"></div>
+
+    <button id="calculateBtn">Hesapla</button>
+    <button id="saveBtn" style="display: none; margin-top: 10px;">💾 Maaşı Kaydet</button>
+    <button id="installBtn" style="display: none; margin-top: 10px;">📲 Uygulama Olarak Yükle</button>
+
+    <div class="results" id="results"></div>
+
+    <h3>📜 Önceki Dönem Maaşlar</h3>
+    <div id="savedSalaries" class="salary-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

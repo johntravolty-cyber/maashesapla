@@ -1,0 +1,22 @@
+{
+  "name": "Maaş Hesaplayıcı",
+  "short_name": "Hesaplayıcı",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0077cc",
+  "orientation": "portrait",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "2.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
